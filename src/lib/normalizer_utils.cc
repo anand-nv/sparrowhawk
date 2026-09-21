@@ -80,7 +80,7 @@ Word* Normalizer::AddWords(Utterance* utt, Token* token,
 
   for (int i = 0; i < word_names.size(); ++i) {
     if (word_names[i] == ",")
-      word = AddWord(utt, token, "sil");
+      word = AddWord(utt, token, ",");
     else
       word = AddWord(utt, token, word_names[i]);
   }
